@@ -1,0 +1,6 @@
+{
+  "name": "Raghav Dental Care",
+  "description": "A single-page hero experience with a looping cinematic background video, glassmorphic navigation, and precise dental care branding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
